@@ -2,7 +2,7 @@
 
 This repository contains a collection of beginner-level assembly language programs written for the Netwide Assembler (NASM). The programs are designed to help newcomers understand fundamental concepts of low-level programming, including basic input/output, arithmetic operations, and data manipulation.
 
-Contents
+## Contents
 The repository is organized into folders, with each one corresponding to a specific programming assignment or topic.
 
 Addition: Programs demonstrating integer addition.
@@ -21,10 +21,10 @@ String Operation: Examples of manipulating strings, such as converting case.
 
 Subtraction: Programs for performing integer subtraction.
 
-Getting Started
+## Getting Started
 To run these programs, you'll need NASM and a linker. The most common linker for these types of programs is ld.
 
-Prerequisites
+## Prerequisites
 NASM: Netwide Assembler
 
 GCC: GNU Compiler Collection (often includes ld)
